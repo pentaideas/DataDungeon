@@ -1,5 +1,11 @@
 # Publication license and source notices
 
+## Grant Information
+
+The contents of these ancillary materials were developed under a grant from the U.S. Department of Education (Department). The Department does not mandate or prescribe practices, models, or other activities described or discussed in this document. The contents of these ancillary materials may contain examples of, adaptations of, and links to resources created and maintained by another public or private organization. The Department does not control or guarantee the accuracy, relevance, timeliness, or completeness of this outside information. The content of these ancillary materials does not necessarily represent the policy of the Department. This publication is not intended to represent the views or policy of, or be an endorsement of any views expressed or materials provided by, any Federal agency.
+
+## Original contributions
+
 Original contributions to **Data Dungeon: The Linked Labyrinth** are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), to the extent the project rights holders own copyright or related rights. This covers original teaching materials, Java code, verification code, and project artwork. See [LICENSE](LICENSE) for the full legal text.
 
 You may copy, modify, redistribute, and use these contributions commercially. Attribution is appreciated, but is not required for the CC0 contributions. CC0 does not assert that AI-generated material is copyrightable, waive third-party rights, or imply endorsement.
@@ -16,7 +22,7 @@ This companion adds a dungeon setting, focused workshops, renamed and simplified
 
 ## Format inspiration
 
-Michael Penta, *Companion Materials for OpenStax: Introduction to Python Programming*, Chapter 5 (2025), supplied under CC0 1.0. Its chapter organization informed this companion.
+Michael Penta, [*Companion Materials for OpenStax: Introduction to Python Programming*](https://oercommons.org/courseware/lesson/139005/overview), Chapter 5 (2025), supplied under CC0 1.0. Its chapter organization informed this companion.
 
 Other third-party material, including linked resources and software dependencies, retains its applicable terms. Links do not place external works under this project's dedication.
 

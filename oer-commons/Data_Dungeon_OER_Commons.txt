@@ -1,0 +1,104 @@
+Data Dungeon: The Linked Labyrinth — Companion Materials for Open Data Structures in Java
+Michael Penta • Northern Essex Community College
+
+Overview
+
+How do you find the shortest path out of a maze? Which trap fires first if two are scheduled for the same instant? In Data Dungeon, students answer questions like these by tracing, implementing, and testing Java data structures. Ten independent workshops accompany Chapters 1–6 and 10–12 of Pat Morin’s Open Data Structures. Each pairs a Java program with a guided activity and opportunities to evaluate AI suggestions or work without AI.
+
+How to Use These Files
+
+Choose a workshop and download its Word document and the Java starter files. Each workshop stands alone. Chapter 2 includes separate inventory and circular queue projects. You can complete either one first.
+
+Install a Java Development Kit (JDK) version 11 or later. Check that java -version and javac -version both work. Extract the starter archive and open a terminal in the folder for your activity. Compile with javac *.java and run the command listed for your chapter. For example, in starter/chapter01, run java Game.
+
+Predict what the program will do before you run it. Some starter methods are deliberately incomplete. Use the chapter instructions to decide which parts to change. Test your prediction against a trace or a boundary case and explain any differences.
+
+Read the free textbook at https://opendatastructures.org/ods-java/.
+
+Chapter 1 — At the Threshold
+
+Build a map of rooms and passages. Trace object references to predict where the player can move and explain what a missing exit means in Java.
+
+starter/chapter01   |   java Game
+
+Chapter 2 — The Adventurer’s Pack
+
+Grow an array when the pack fills up. Find an item by its identifier and remove it while preserving the order of the remaining items.
+
+starter/chapter02   |   java PackGame
+
+Chapter 2 • Circular Queue Workshop — The Waiting Encounters
+
+Run an encounter desk with a circular queue. Track the front and the next available slot as the queue wraps around, then copy the entries in arrival order when the array grows.
+
+starter/chapter02_queue   |   java EncounterDesk
+
+Chapter 3 — The Shifting Procession
+
+Move a cursor through a doubly linked list. Draw the links before and after inserting or removing an encounter and check the sentinel when the list becomes empty.
+
+starter/chapter03   |   java ProcessionGame
+
+Chapter 4 — The Ordered Directory
+
+Search a skiplist for a room number or the next higher key. Insert rooms at specified heights and compare the number of rightward moves on different search paths.
+
+starter/chapter04   |   java DirectoryGame
+
+Chapter 5 — The Keeper’s Registry
+
+Store artifacts in a hash table with five buckets. Trace a collision, then remove one artifact without losing access to the others in its chain.
+
+starter/chapter05   |   java RegistryGame
+
+Chapter 6 — The Archive of Doors
+
+Search an unbalanced binary search tree by door number. Follow the comparisons to the insertion point and explain how the order of arrivals changes the tree.
+
+starter/chapter06   |   java ArchiveGame
+
+Chapter 10 — The Awakening Traps
+
+Schedule traps in an array-based min-heap. Restore heap order after insertion and removal, and use registration order to resolve ties.
+
+starter/chapter10   |   java TrapGame
+
+Chapter 11 — The Treasure Catalogue
+
+Merge sorted groups of treasures while keeping equally valued items in their original order. Compare the number of comparisons with insertion sort.
+
+starter/chapter11   |   java CatalogueGame
+
+Chapter 12 — The Labyrinth Revealed
+
+Find a shortest route through an unweighted maze using breadth-first search. Record distances and predecessors, reconstruct the route, and explain what happens when a room is unreachable.
+
+starter/chapter12   |   java LabyrinthGame
+
+Instructor Resources
+
+The instructor materials include nine teaching guides, a chapter plan, and ten Java reference projects. The Chapter 2 guide covers both workshops. Solutions are public, so use a fresh example if you want students to solve an unseen problem.
+
+Grant Information
+
+The contents of these ancillary materials were developed under a grant from the U.S. Department of Education (Department). The Department does not mandate or prescribe practices, models, or other activities described or discussed in this document. The contents of these ancillary materials may contain examples of, adaptations of, and links to resources created and maintained by another public or private organization. The Department does not control or guarantee the accuracy, relevance, timeliness, or completeness of this outside information. The content of these ancillary materials does not necessarily represent the policy of the Department. This publication is not intended to represent the views or policy of, or be an endorsement of any views expressed or materials provided by, any Federal agency.
+
+Publication License and AI Disclosure
+
+Open Reuse
+
+To the extent the project rights holders own copyright or related rights, they dedicate the original contributions to Data Dungeon: The Linked Labyrinth to the public domain under CC0 1.0 Universal. This includes original teaching materials, Java code, verification code, and project artwork. You may copy, modify, redistribute, and use these contributions commercially. Attribution is appreciated but is not required for these CC0 contributions.
+
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+Source Attribution and Exceptions
+
+Pat Morin, Open Data Structures (Java edition 0.1G): https://opendatastructures.org/ods-java/. The textbook and source code are licensed under CC BY 2.5 Canada: https://creativecommons.org/licenses/by/2.5/ca/. This companion adapts selected topics for dungeon workshops with renamed and simplified structures, new contracts, tests, and AI learning activities. Morin material retains its license, attribution, copyright notices, and warranty disclaimers; CC0 covers only original project contributions. Keep this credit and the license link with redistributed adaptations, including extracted code. No endorsement by Pat Morin is implied.
+
+Format inspiration: Michael Penta, Companion Materials for OpenStax: Introduction to Python Programming, Chapter 5 (2025), supplied under CC0 1.0. Other third-party material retains its applicable terms. CC0 applies only to rights held by the project rights holders and does not assert that AI-generated material is copyrightable.
+
+AI Disclosure
+
+This work was AI-created, human-prompted, human-edited, and human-verified. Text, instructional activities, and code were generated using ChatGPT (OpenAI). Decorative artwork was generated using OpenAI image generation.
+
+AI tool citation: OpenAI. (2026). ChatGPT [large language model]. https://chatgpt.com/. Exact model-version identifiers were not recorded. Human prompting, editing, and verification do not imply that the work is error-free or that classroom trials have been completed.

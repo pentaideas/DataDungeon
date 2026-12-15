@@ -33,4 +33,4 @@ For example: “Teaching adaptation of selected topics from Pat Morin, Open Data
 
 ## Other credits
 
-The existing project records Michael Penta's *Companion Materials for OpenStax: Introduction to Python Programming*, Chapter 5 (2025), as a supplied CC0 format reference. That source document is not included here; its license/provenance should be retained by the maintainer. Decorative artwork is disclosed as generated using OpenAI image generation. Exact ChatGPT model versions were not recorded. Neither AI disclosure nor source attribution implies a completed classroom pilot.
+The existing project records Michael Penta's [*Companion Materials for OpenStax: Introduction to Python Programming*](https://oercommons.org/courseware/lesson/139005/overview), Chapter 5 (2025), as a supplied CC0 format reference. That source document is not included here; its license/provenance should be retained by the maintainer. Decorative artwork is disclosed as generated using OpenAI image generation. Exact ChatGPT model versions were not recorded. Neither AI disclosure nor source attribution implies a completed classroom pilot.

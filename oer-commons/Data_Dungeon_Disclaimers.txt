@@ -1,0 +1,23 @@
+Grant Information
+
+The contents of these ancillary materials were developed under a grant from the U.S. Department of Education (Department). The Department does not mandate or prescribe practices, models, or other activities described or discussed in this document. The contents of these ancillary materials may contain examples of, adaptations of, and links to resources created and maintained by another public or private organization. The Department does not control or guarantee the accuracy, relevance, timeliness, or completeness of this outside information. The content of these ancillary materials does not necessarily represent the policy of the Department. This publication is not intended to represent the views or policy of, or be an endorsement of any views expressed or materials provided by, any Federal agency.
+
+Publication License and AI Disclosure
+
+Open Reuse
+
+To the extent the project rights holders own copyright or related rights, they dedicate the original contributions to Data Dungeon: The Linked Labyrinth to the public domain under CC0 1.0 Universal. This includes original teaching materials, Java code, verification code, and project artwork. You may copy, modify, redistribute, and use these contributions commercially. Attribution is appreciated but is not required for these CC0 contributions.
+
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+Source Attribution and Exceptions
+
+Pat Morin, Open Data Structures (Java edition 0.1G): https://opendatastructures.org/ods-java/. The textbook and source code are licensed under CC BY 2.5 Canada: https://creativecommons.org/licenses/by/2.5/ca/. This companion adapts selected topics for dungeon workshops with renamed and simplified structures, new contracts, tests, and AI learning activities. Morin material retains its license, attribution, copyright notices, and warranty disclaimers; CC0 covers only original project contributions. Keep this credit and the license link with redistributed adaptations, including extracted code. No endorsement by Pat Morin is implied.
+
+Format inspiration: Michael Penta, Companion Materials for OpenStax: Introduction to Python Programming, Chapter 5 (2025), supplied under CC0 1.0. Other third-party material retains its applicable terms. CC0 applies only to rights held by the project rights holders and does not assert that AI-generated material is copyrightable.
+
+AI Disclosure
+
+This work was AI-created, human-prompted, human-edited, and human-verified. Text, instructional activities, and code were generated using ChatGPT (OpenAI). Decorative artwork was generated using OpenAI image generation.
+
+AI tool citation: OpenAI. (2026). ChatGPT [large language model]. https://chatgpt.com/. Exact model-version identifiers were not recorded. Human prompting, editing, and verification do not imply that the work is error-free or that classroom trials have been completed.

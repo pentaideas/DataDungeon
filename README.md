@@ -12,7 +12,13 @@ Each activity is independent. Starter limitations and defects are intentional; f
 
 See [PUBLICATION_REVIEW.md](PUBLICATION_REVIEW.md) for review findings and the remaining human checks.
 
-The uploaded publication-review revision is now on `main`. Its [Java 11/21 verification run](https://github.com/pentaideas/DataDungeon/actions/runs/39815292642) passed all 47 tests on each Java version (nine starter checks and 38 completion checks).
+The earlier publication review is documented in the project history. Its [Java 11/21 verification run](https://github.com/pentaideas/DataDungeon/actions/runs/39815292642) passed all 47 tests on each Java version (nine starter checks and 38 completion checks).
+
+## OER Commons
+
+[One-page publication notices (PDF)](oer-commons/Data_Dungeon_Disclaimers.pdf) · [Editable Word page](oer-commons/Data_Dungeon_Disclaimers.docx) · [Plain text for Open Author](oer-commons/Data_Dungeon_Disclaimers.txt)
+
+The [draft resource description and chapter summaries](oer-commons/Data_Dungeon_OER_Commons.txt) include the full notices. For a layout like [Python Adventure](https://oercommons.org/courseware/lesson/139005/overview), put Grant Information and AI Disclosure in separate sections at the end of the resource. Keep the publication license and source exceptions visible alongside them. The same notices appear on the final page of each activity, instructor guide, and chapter plan.
 
 ## Materials
 
@@ -61,9 +67,9 @@ Student documents are in `docs/`. Instructor guides sit beside their reference s
 
 The agreed chapter set is complete: Chapters 1–6 and 10–12, plus the Chapter 2 circular-queue workshop. Chapters 7–9 and 13–14 are outside this release; no additional chapters are planned. The book plan records this same complete scope.
 
-Instructor-review drafts. Chapter 2 starter code deliberately refuses growth and leaves removal unfinished. All ten activity projects have tested completion paths within their permitted edit scopes. The original starter checks and new completion checks total 47 tests, passing on Java 11 and Java 21. [Verified run](https://github.com/pentaideas/DataDungeon/actions/runs/39815292642). Word layouts have been reviewed. Original contributions are dedicated under CC0 1.0; third-party material retains its applicable terms.
+Chapter 2 starter code deliberately refuses growth and leaves removal unfinished. All ten activity projects have tested completion paths within their permitted edit scopes. The original starter checks and new completion checks total 47 tests, passing on Java 11 and Java 21. [Verified run](https://github.com/pentaideas/DataDungeon/actions/runs/39815292642). Word layouts have been reviewed. Original contributions are dedicated under CC0 1.0; third-party material retains its applicable terms.
 
-The chapter format follows Michael Penta’s *Companion Materials for OpenStax: Introduction to Python Programming*, Chapter 5 (2025). See [SOURCES.md](SOURCES.md#other-credits) for the supplied reference and its unresolved publication-link and license-provenance record. Textbook: https://opendatastructures.org/ods-java/
+The chapter format follows Michael Penta’s *Companion Materials for OpenStax: Introduction to Python Programming*, Chapter 5 (2025). See the [published resource](https://oercommons.org/courseware/lesson/139005/overview) and [source notes](SOURCES.md#other-credits). Textbook: https://opendatastructures.org/ods-java/
 
 This work was AI-created, human-prompted, human-edited, and human-verified. Text, instructional activities, and code were generated using ChatGPT (OpenAI). Decorative artwork was generated using OpenAI image generation. Classroom review remains appropriate.
 
@@ -83,6 +89,10 @@ Instructor solutions are in this public repository and are visible to students. 
 ## Completion standard for each chapter
 
 Before advancing a chapter, include the student Word assignment, complete starter project, instructor Word guide, runnable reference solution, expected traces, assessment criteria, and teaching notes. Demonstrate each required feature using only permitted changes; test boundary behavior and verify that the Word listings match the Java sources. AI tasks must specify a purpose, permitted assistance, a concrete verification method, and an equivalent access alternative. Student timing and live AI interactions still require classroom observation.
+
+## Grant Information
+
+The contents of these ancillary materials were developed under a grant from the U.S. Department of Education (Department). The Department does not mandate or prescribe practices, models, or other activities described or discussed in this document. The contents of these ancillary materials may contain examples of, adaptations of, and links to resources created and maintained by another public or private organization. The Department does not control or guarantee the accuracy, relevance, timeliness, or completeness of this outside information. The content of these ancillary materials does not necessarily represent the policy of the Department. This publication is not intended to represent the views or policy of, or be an endorsement of any views expressed or materials provided by, any Federal agency.
 
 ## Publication license and AI disclosure
 
